@@ -1,3 +1,4 @@
+using System.Collections.Specialized;
 using UnityEngine;
 
 /// <summary>
@@ -211,6 +212,7 @@ public class PlayerController : MonoBehaviour
         {
             Quaternion target = Quaternion.LookRotation(flatVel.normalized, Vector3.up);
             hamsterVisual.rotation = Quaternion.Slerp(hamsterVisual.rotation, target, hamsterTurnSpeed * Time.deltaTime);
+            //hamsterVisual.rotation *= Quaternion.Euler(90, 0, 0);
         }
     }
 
