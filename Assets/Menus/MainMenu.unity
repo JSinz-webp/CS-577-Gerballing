@@ -800,6 +800,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4608373338827495630, guid: f056671ca374a704aad148455e48f630, type: 3}
+      propertyPath: m_Volume
+      value: 0.17
+      objectReference: {fileID: 0}
+    - target: {fileID: 4608373338827495630, guid: f056671ca374a704aad148455e48f630, type: 3}
       propertyPath: m_Resource
       value: 
       objectReference: {fileID: 8300000, guid: db8a99b21baf41f4d835bcfab4d2364e, type: 3}

@@ -3073,12 +3073,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4608373338827495630, guid: f056671ca374a704aad148455e48f630, type: 3}
       propertyPath: m_Volume
-      value: 0.272
+      value: 0.17
       objectReference: {fileID: 0}
     - target: {fileID: 4608373338827495630, guid: f056671ca374a704aad148455e48f630, type: 3}
       propertyPath: m_Resource
       value: 
-      objectReference: {fileID: 8300000, guid: a330b5f445aa02c48b5e4f22387df48c, type: 3}
+      objectReference: {fileID: 8300000, guid: 49f69e68f17815f40a8f7edc1a6eee00, type: 3}
     - target: {fileID: 8888025067790708041, guid: f056671ca374a704aad148455e48f630, type: 3}
       propertyPath: m_Name
       value: Music Manager

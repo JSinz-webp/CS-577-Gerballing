@@ -1597,6 +1597,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4608373338827495630, guid: f056671ca374a704aad148455e48f630, type: 3}
+      propertyPath: m_Volume
+      value: 0.18
+      objectReference: {fileID: 0}
+    - target: {fileID: 4608373338827495630, guid: f056671ca374a704aad148455e48f630, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 6a53dbc1266b66048a2312a83bd90bee, type: 3}
     - target: {fileID: 8888025067790708041, guid: f056671ca374a704aad148455e48f630, type: 3}
       propertyPath: m_Name
       value: Music Manager
