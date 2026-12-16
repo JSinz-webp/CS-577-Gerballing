@@ -16,10 +16,6 @@ public class ScoreCounter : MonoBehaviour
     public void AddScore(int amount)
     {
         score += amount;
-    }
-
-    void Update()
-    {
         scoretext.text = "Score: " + score;
     }
 }

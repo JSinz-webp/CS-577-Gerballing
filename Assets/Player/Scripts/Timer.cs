@@ -15,10 +15,12 @@ public class Timer : MonoBehaviour
     void Update()
     {
         timeRemaining -= Time.deltaTime;
-        if (timeRemaining < 0)
+        if (timeRemaining <= 0)
         {
             timeRemaining = 0;
         }
         Timertext.text = "Time: " + timeRemaining.ToString("F0");
     }
+
+    
 }
