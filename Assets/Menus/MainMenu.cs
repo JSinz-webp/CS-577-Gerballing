@@ -16,6 +16,7 @@ public class MainMenu : MonoBehaviour
 
     public void StartGame()
     {
+        ScoreCounter.resetScore();
         SceneManager.LoadScene(firstLevel);
     }
 

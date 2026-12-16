@@ -7,7 +7,7 @@ public class Timer : MonoBehaviour
     private TMP_Text Timertext;
     private GameObject time_up;
     [SerializeField] 
-    private float timeRemaining = 60;
+    public float timeRemaining = 60;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -25,6 +25,8 @@ public class Timer : MonoBehaviour
         
         yield return new WaitForSecondsRealtime(3); // Wait for 3 seconds in real time
         Time.timeScale = 1; // Resume the game
+
+        ScoreCounter.resetScore(); // Reset the score
 
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex); // Reload the current scene
     }

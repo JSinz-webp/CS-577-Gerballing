@@ -78,8 +78,12 @@ public class PlayerController : MonoBehaviour
     float baseJumpForce;
     Vector3 hamsterBaseScale;
 
+    private ScoreCounter scoreCounter;
+
     void Awake()
-    {
+    {   
+        scoreCounter = GameObject.Find("ScoreCounter").GetComponent<ScoreCounter>();
+
         rb = GetComponent<Rigidbody>();
         rb.maxAngularVelocity = maxAngularVelocity;
         rb.interpolation = RigidbodyInterpolation.Interpolate;           // smooth camera follow
@@ -228,7 +232,8 @@ public class PlayerController : MonoBehaviour
     }
 
     public void Respawn()
-    {
+    {   
+        scoreCounter.AddScore(-300); // Deduct 100 points on respawn
         SetVelocity(Vector3.zero);
         rb.angularVelocity = Vector3.zero;
         rb.position = checkpointPos;

@@ -9,11 +9,13 @@ public class EndGoal : MonoBehaviour
     [SerializeField] private string sceneName; // Reference to the next scene to load
     private GameObject Event_Text;
     private AudioSource audioSource;
-
+    private ScoreCounter scoreCounter;
+    private float time_score;
     void Awake()
     {
         Event_Text = GameObject.Find("Event_Text");
         audioSource = GetComponent<AudioSource>();
+        scoreCounter = GameObject.Find("ScoreCounter").GetComponent<ScoreCounter>();
 
         if (string.IsNullOrEmpty(sceneName))
         {
@@ -36,6 +38,10 @@ public class EndGoal : MonoBehaviour
         Event_Text.TryGetComponent(out TMP_Text winText);
         winText.text = "Goal!!!";
         Event_Text.SetActive(true);
+
+        time_score = GameObject.Find("Time").GetComponent<Timer>().timeRemaining;
+
+        scoreCounter.AddScore((int)time_score); // Add the remaining time to the score
 
         audioSource.Play(); // Play the goal sound
         Time.timeScale = 0.2f; // Pause the game
