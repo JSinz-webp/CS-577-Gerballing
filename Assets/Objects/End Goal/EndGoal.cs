@@ -9,10 +9,12 @@ public class EndGoal : MonoBehaviour
     [SerializeField] private SceneAsset sceneAsset; // Reference to the next scene to load
     private string nextScene; // Reference to the next scene to load
     private GameObject Event_Text;
+    private AudioSource audioSource;
 
     void Awake()
     {
         Event_Text = GameObject.Find("Event_Text");
+        audioSource = GetComponent<AudioSource>();
 
         if (sceneAsset != null)
         {
@@ -40,6 +42,7 @@ public class EndGoal : MonoBehaviour
         winText.text = "Goal!!!";
         Event_Text.SetActive(true);
 
+        audioSource.Play(); // Play the goal sound
         Time.timeScale = 0; // Pause the game
         Debug.Log("Time scale set to 0. Game paused.");
 
