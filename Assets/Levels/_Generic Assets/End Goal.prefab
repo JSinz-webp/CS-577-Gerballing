@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1560404238164542572}
   - component: {fileID: 9200661853286552500}
+  - component: {fileID: 8516812862958242670}
   m_Layer: 0
   m_Name: End Goal
   m_TagString: Untagged
@@ -55,6 +56,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 8.08, y: 6.94, z: 4.77}
   m_Center: {x: 0.67, y: 3.16, z: 0}
+--- !u!114 &8516812862958242670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6377334360352773087}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f09960e32c773d549909a57c3e6bb4df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EndGoal
+  sceneAsset: {fileID: 0}
 --- !u!1 &8495944262970096171
 GameObject:
   m_ObjectHideFlags: 0
