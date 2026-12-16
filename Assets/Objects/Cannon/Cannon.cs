@@ -15,6 +15,13 @@ public class Cannon : MonoBehaviour
     public float range = 40f;
     public float ballLifetime = 5f;
 
+    private AudioSource audioSource;
+
+    void Awake()
+    {
+        audioSource = GetComponent<AudioSource>();
+    }
+
     private float timer;
 
     void Update()
@@ -35,11 +42,15 @@ public class Cannon : MonoBehaviour
             timer = 0f;
         }
     }
+    void ShotSFX()
+    {
+        audioSource.Play();
+    }
 
     void Shoot()
     {
-        Rigidbody ball = Instantiate(
-            cannonballPrefab, firePoint.position, firePoint.rotation);
+        Rigidbody ball = Instantiate(cannonballPrefab, firePoint.position, firePoint.rotation);
+        ShotSFX();
         ball.linearVelocity = firePoint.forward * shotSpeed;
         Destroy(ball.gameObject, ballLifetime);
     }
