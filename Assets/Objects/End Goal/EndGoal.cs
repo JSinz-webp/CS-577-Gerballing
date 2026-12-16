@@ -43,8 +43,8 @@ public class EndGoal : MonoBehaviour
         Event_Text.SetActive(true);
 
         audioSource.Play(); // Play the goal sound
-        Time.timeScale = 0; // Pause the game
-        Debug.Log("Time scale set to 0. Game paused.");
+        Time.timeScale = 0.2f; // Pause the game
+        Debug.Log("Time scale set to 0.2. Game slowed.");
 
         yield return new WaitForSecondsRealtime(3); // Wait for 3 seconds
 
