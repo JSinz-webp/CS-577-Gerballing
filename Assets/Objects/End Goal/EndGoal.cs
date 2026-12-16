@@ -6,8 +6,7 @@ using TMPro;
 
 public class EndGoal : MonoBehaviour
 {
-    [SerializeField] private SceneAsset sceneAsset; // Reference to the next scene to load
-    private string nextScene; // Reference to the next scene to load
+    [SerializeField] private string sceneName; // Reference to the next scene to load
     private GameObject Event_Text;
     private AudioSource audioSource;
 
@@ -16,13 +15,9 @@ public class EndGoal : MonoBehaviour
         Event_Text = GameObject.Find("Event_Text");
         audioSource = GetComponent<AudioSource>();
 
-        if (sceneAsset != null)
+        if (string.IsNullOrEmpty(sceneName))
         {
-            nextScene = sceneAsset.name; // Get the name of the next scene from the SceneAsset
-        }
-        else
-        {
-            Debug.LogError("SceneAsset reference is missing in EndGoal script.");
+            Debug.LogError("SceneName is missing in EndGoal script.");
         }
     }
 
@@ -48,10 +43,10 @@ public class EndGoal : MonoBehaviour
 
         yield return new WaitForSecondsRealtime(3); // Wait for 3 seconds
 
-        Debug.Log("Loading next scene: " + nextScene);
+        Debug.Log("Loading next scene: " + sceneName);
         Time.timeScale = 1; // Resume the game
         Debug.Log("Time scale set to 1. Game resumed.");
 
-        SceneManager.LoadScene(nextScene);
+        SceneManager.LoadScene(sceneName); // Load the next scene
     }
 }
