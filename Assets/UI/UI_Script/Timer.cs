@@ -6,17 +6,20 @@ public class Timer : MonoBehaviour
 {
     private TMP_Text Timertext;
     private GameObject time_up;
-    private float timeRemaining = 60; // Set the initial time in seconds
+    [SerializeField] 
+    private float timeRemaining = 60;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         Timertext = GetComponent<TMP_Text>();
-        time_up = GameObject.Find("Time Up");
+        time_up = GameObject.Find("Event_Text");
         time_up.SetActive(false); // Hide the "Time Up" text at the start
     }
 
     IEnumerator TimeUp()
     {
+        time_up.TryGetComponent(out TMP_Text timeUpText);
+        timeUpText.text = "Time Up!!!";
         time_up.SetActive(true);
         Time.timeScale = 0; // Pause the game
         
