@@ -5198,7 +5198,7 @@ PrefabInstance:
     - target: {fileID: 8516812862958242670, guid: a460825fca3dd1546bce6ea70bb674a1, type: 3}
       propertyPath: sceneAsset
       value: 
-      objectReference: {fileID: 102900000, guid: 529528c81458220439f310e6713bccfe, type: 3}
+      objectReference: {fileID: 102900000, guid: 49d0e474bb385a44ba52e6cb9d2decce, type: 3}
     - target: {fileID: 9200661853286552500, guid: a460825fca3dd1546bce6ea70bb674a1, type: 3}
       propertyPath: m_Size.x
       value: 1.8577957
